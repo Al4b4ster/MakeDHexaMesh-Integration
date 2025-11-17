@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-makeDHexaMesh",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-g",
+        "-O3",
+        "-DNDEBUG",
+        "-o",
+        "makeDHexaMesh.exe",
+        "main.cpp",
+        "Util.cpp",
+        "MeshGenerationDHexa.cpp",
+        "ObservationLine.cpp",
+        "ObservationPoint.cpp",
+        "ObservingSiteList.cpp",
+        "TopographyData.cpp",
+        "Lake.cpp",
+        "Cuboids.cpp",
+        "Ellipsoids.cpp"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

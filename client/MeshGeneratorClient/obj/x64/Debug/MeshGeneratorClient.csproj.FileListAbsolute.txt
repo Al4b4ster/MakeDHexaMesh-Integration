@@ -1,0 +1,7 @@
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\bin\x64\Debug\MeshGeneratorClient.exe.config
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\bin\x64\Debug\MeshGeneratorClient.exe
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\bin\x64\Debug\MeshGeneratorClient.pdb
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\obj\x64\Debug\MeshGeneratorClient.csproj.AssemblyReference.cache
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\obj\x64\Debug\MeshGeneratorClient.csproj.CoreCompileInputs.cache
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\obj\x64\Debug\MeshGeneratorClient.exe
+F:\NordWest\Femtic_Meshes\MeshGeneratorTest\MeshGeneratorClient\obj\x64\Debug\MeshGeneratorClient.pdb
